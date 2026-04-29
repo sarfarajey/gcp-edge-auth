@@ -1,0 +1,36 @@
+{
+  "name": "@sarfarajey/gcp-edge-auth",
+  "version": "1.0.0",
+  "description": "Google Cloud service account auth for edge runtimes — JWT, OAuth2 access tokens, Cloud Run ID tokens, Firestore REST. Zero dependencies, Web Crypto only.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./firestore": "./src/firestore.js"
+  },
+  "main": "./src/index.js",
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "google-cloud",
+    "gcp",
+    "service-account",
+    "oauth2",
+    "jwt",
+    "cloud-run",
+    "firestore",
+    "cloudflare-workers",
+    "edge",
+    "vercel-edge",
+    "deno"
+  ],
+  "license": "MIT",
+  "author": "sarfarajey",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sarfarajey/gcp-edge-auth.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
